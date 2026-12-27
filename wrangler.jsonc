@@ -1,0 +1,7 @@
+{
+  "name": "ski-pyrenees-notifs",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": { "ORIGINE": "https://madi64-lab.github.io" }
+}
